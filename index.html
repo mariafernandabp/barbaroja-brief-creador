@@ -113,6 +113,19 @@
   .tl-item.pago .tl-num{background:#fff;}
   .tl-item.pago .tl-date{color:var(--green-ink); font-size:13px;}
 
+  /* Entregables */
+  .ent-row{display:flex; gap:16px; align-items:flex-start; background:var(--bg); border-radius:14px; padding:18px 20px; margin-bottom:12px;}
+  .ent-num{flex-shrink:0; min-width:52px; height:52px; border-radius:12px; background:var(--navy); color:#4ADE80; font-size:24px; font-weight:900; display:flex; align-items:center; justify-content:center;}
+  .ent-title{font-size:16px; font-weight:800; margin-bottom:4px;}
+  .ent-desc{font-size:14px; color:#374151; line-height:1.55;}
+  .ent-sub{font-size:13px; font-weight:800; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin:0 0 12px;}
+  .ent-total{background:var(--navy); color:#fff; border-radius:16px; padding:22px 24px; margin:20px 0 12px;}
+  .ent-total-title{font-size:13px; font-weight:700; color:#94A3B8; margin-bottom:8px;}
+  .ent-total-main{font-size:20px; font-weight:900; line-height:1.4;}
+  .ent-total-main span{color:#4ADE80;}
+  .ent-opt{border:2px dashed var(--green); border-radius:14px; padding:18px 20px;}
+  .ent-opt .ent-title{color:var(--green-ink);}
+
   /* Entrega */
   .entrega-box{background:var(--navy); border-radius:20px; padding:32px 30px; color:#fff;}
   .entrega-sublabel{font-size:14px; font-weight:600; color:#94A3B8; margin-bottom:14px;}
@@ -220,6 +233,20 @@
   </div>
 
   <div class="card-section">
+    <div class="card-tag">Qué debes entregar</div>
+    <div class="card-title">Tus entregables</div>
+    <div class="ent-sub">Por cada guion</div>
+    <div class="ent-row"><div class="ent-num">1</div><div><div class="ent-title">Video editado con el hook 1</div><div class="ent-desc">Completo y <strong>listo para publicar</strong>: abre con el primer hook y sigue con el resto del guion.</div></div></div>
+    <div class="ent-row"><div class="ent-num">2</div><div><div class="ent-title">Hooks en crudo: el hook 2 y el hook 3</div><div class="ent-desc">Graba solo esas dos aperturas y envíalas <strong>sin editar</strong>, un archivo por hook.</div></div></div>
+    <div class="ent-row"><div class="ent-num">+</div><div><div class="ent-title">Las tomas en crudo del video</div><div class="ent-desc">Todos los clips originales que grabaste para ese guion, sin editar.</div></div></div>
+    <div class="ent-total">
+      <div class="ent-total-title">En total, por los 4 guiones:</div>
+      <div class="ent-total-main"><span>4</span> videos editados + <span>8</span> hooks en crudo + tus tomas en crudo</div>
+    </div>
+    <div class="ent-opt"><div class="ent-title">⭐ Opcional y muy valorado</div><div class="ent-desc">En lugar de enviar los hooks 2 y 3 en crudo, puedes entregarlos ya editados: <strong>3 videos completos por guion</strong>, iguales pero cada uno con un hook distinto (12 videos en total).</div></div>
+  </div>
+
+  <div class="card-section">
     <div class="card-tag">Si eres mujer</div>
     <div class="card-title">Tu mirada es la clave</div>
     <p class="body-text">Tu contenido va orientado a <strong>lo que una mujer quiere ver en un hombre</strong>: que se cuide, que huela rico, que lleve la barba y el cabello bien arreglados. También puedes hablar de los kits como <strong>regalo para él</strong>: tu pareja, tu papá, tu hermano o un amigo.</p>
@@ -288,19 +315,9 @@
   </div>
 
   <div class="card-section">
-    <div class="card-tag">Entrega</div>
-    <div class="card-title">Cómo enviar tus videos</div>
+    <div class="card-tag">Dónde entregar</div>
+    <div class="card-title">Cómo subir y nombrar tus archivos</div>
     <div class="entrega-box">
-      <div class="entrega-sublabel">Por cada video nos entregas:</div>
-      <div class="entrega-files-box" style="margin-bottom:12px;">
-        <span class="entrega-file-label">🎬 1 video editado y listo para publicar, con el primer hook</span>
-        <span class="entrega-file-label" style="margin-top:10px;">🎞️ Los 2 hooks adicionales en crudo</span>
-        <span class="entrega-file-label" style="margin-top:10px;">📁 El material en crudo del video (todas las tomas que grabaste)</span>
-      </div>
-      <div class="entrega-files-box" style="margin-bottom:28px; border:1px solid rgba(74,222,128,.35);">
-        <span class="entrega-file-label" style="color:#4ADE80;">⭐ Opcional y muy valorado</span>
-        <p class="body-text" style="color:#CBD5E1; font-size:13.5px; margin-bottom:0;">Si prefieres, entréganos los 3 hooks ya editados: <strong style="color:#fff;">3 videos completos por guion</strong>, cada uno con un hook distinto.</p>
-      </div>
       <div class="entrega-sublabel">Carpeta de entrega</div>
       <a href="https://drive.google.com/drive/folders/1Fimf12AgCGsRRZFZ_OxChUuk2NtAsBOr" target="_blank" class="entrega-link">
         <div class="entrega-link-icon">📁</div>
@@ -327,7 +344,7 @@
         <span class="entrega-file-label" style="margin-top:12px;">En CRUDO → el resto de tomas, numeradas:</span>
         <span class="entrega-file-line">BARBAROJA_TuNombre_Guion01_Toma01_CRUDO.mp4</span>
         <span class="entrega-file-line">BARBAROJA_TuNombre_Guion01_Toma02_CRUDO.mp4 …</span>
-        <span class="entrega-file-label" style="margin-top:12px;">Opcional, en EDITADO → los otros 2 videos completos:</span>
+        <span class="entrega-file-label" style="margin-top:12px;">Opcional, en EDITADO → si entregas los hooks 2 y 3 editados:</span>
         <span class="entrega-file-line">BARBAROJA_TuNombre_Guion01_Hook2.mp4</span>
         <span class="entrega-file-line">BARBAROJA_TuNombre_Guion01_Hook3.mp4</span>
       </div>
